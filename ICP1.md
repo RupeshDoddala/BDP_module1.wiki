@@ -13,7 +13,7 @@
 
 **Inputs and Outputs:**
 
-Initially we have created a directory name called ICP1 and kept the given files in the directry and then created a directory called haddopfiles in HDFS and moed the given files from ICP1 to hdfs and then appended one file to another and put in a new file called initialopfile.txt and then created a temp.txt file and moed it to hdfs from ICP1 and now appended temp file with other two files and stored in a new file named finalopfiole.txt. 
+Initially we have created a directory name called ICP1 and kept the given files in the directory and then created a directory called hadoopfiles in HDFS and moved the given files from ICP1 to hdfs and then appended one file to another and put in a new file called initialopfile.txt and then created a temp.txt file and moved it to hdfs from ICP1 and now appended temp file with other two files and stored in a new file named finalopfile.txt. 
 
 ![s1](https://github.com/RupeshDoddala/BDP_module1/blob/master/ICP1/Documentation/1.PNG)
 
