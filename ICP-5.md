@@ -72,6 +72,21 @@ select* displays all the records present in the table which is empl after perfor
 
 ![](https://github.com/RupeshDoddala/BDP_module1/blob/master/ICP5/documentation/p20.PNG?raw=true)
 
+Task 2: This is almost similar to task 1 where a table is created and named it as employees with certain attributes along with their respective data types. Later we need to export that particular table using sqoop. 
+
+
+1. hive -f tables-schemas.hql
+
+2. hadoop fs -cat /user/hive/warehouse/employees/employees.txt
+
+3. create table employees(name VARCHAR(120),salary FLOAT,id INT);
+
+4. sqoop export --connect jdbc:mysql://localhost/datab2 --username root --password cloudera --table employees --export-dir /user/hive/warehouse/employees/employees.txt -m 1
+
+5. show tables;
+
+6. select * from employees;
+
 **TASK 3:**
 
 'hive' is the command used since we work from hive for this part.
