@@ -60,7 +60,7 @@ Before that I have added dept_no and dept_name fiels and data to the fields.
 
 ![t6](https://github.com/RupeshDoddala/BDP_module1/blob/master/ICP7/Documentation/t6.PNG)
 
-Display employees’ names, salary and manager values of those employees whose salary is 45000 from EMP table using SELECT statement.
+Display employees’ names, salary and manager values of those employees whose salary is 60000 from EMP table using SELECT statement.
 
 ![t7](https://github.com/RupeshDoddala/BDP_module1/blob/master/ICP7/Documentation/t7.PNG)
 
