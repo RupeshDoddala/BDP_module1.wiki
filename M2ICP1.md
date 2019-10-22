@@ -18,6 +18,10 @@ I have used two transformations for this program which are as follows.
 
 **take():** This returns an array of elements. Here this function is used to return the output.
 
+**Map Reduce Function chart:**
+
+![MR](https://github.com/RupeshDoddala/BDP_module1/blob/master/M2ICP1/mapreduce%20task.jpeg)
+
 This is the input for word count example.
 
 ![](https://github.com/RupeshDoddala/BDP_module1/blob/master/M2ICP1/2.JPG)
